@@ -1,0 +1,2 @@
+lofar/planck-dr2/published/www.lofar-surveys.org/public/clusters/table_full_sample.fits	https://www.lofar-surveys.org/public/clusters/table_full_sample.fits
+lofar/planck-dr2/published/www.lofar-surveys.org/static/montage_21x15_highres.jpg	https://www.lofar-surveys.org/static/montage_21x15_highres.jpg

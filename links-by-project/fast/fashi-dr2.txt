@@ -1,0 +1,3 @@
+fast/fashi-dr2/Readme_Tables2-3.txt	https://nadc.china-vo.org/res/file_upload/download?id=1538186
+fast/fashi-dr2/Table2_FASHI_DR2_Extragalactic_Hi_Source_Catalog.csv	https://nadc.china-vo.org/res/file_upload/download?id=1538184
+fast/fashi-dr2/Table3_Cross-matched_catalog_of_FASHI_and_ALFALFA_sources.csv	https://nadc.china-vo.org/res/file_upload/download?id=1538185

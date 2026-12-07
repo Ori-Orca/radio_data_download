@@ -1,0 +1,5 @@
+fast/fashi-dr1/Table2-FASHI_extragalactic_HI_source_catalog.csv	https://nadc.china-vo.org/res/file_upload/download?id=46024
+fast/fashi-dr1/Table3-FASHI_and_ALFALFA_cross-matching_catalog.csv	https://nadc.china-vo.org/res/file_upload/download?id=46023
+fast/fashi-dr1/Table4-The_identified_optical_counterparts_from_the_SGA_catalog.csv	https://nadc.china-vo.org/res/file_upload/download?id=46022
+fast/fashi-dr1/Table5-The_identified_optical_counterparts_from_the_SDSS_spectroscopic_catalog.csv	https://nadc.china-vo.org/res/file_upload/download?id=46021
+fast/fashi-dr1/Table6-The_identified_optical_counterparts_from_the_SDSS_photometric_catalog.csv	https://nadc.china-vo.org/res/file_upload/download?id=46020

@@ -1,0 +1,3 @@
+lofar/lba-deep/published/www.lofar-surveys.org/public/lba_bootes/bootes_deep_lba.cat.hba_matched.v1.0.fits	https://www.lofar-surveys.org/public/lba_bootes/bootes_deep_lba.cat.hba_matched.v1.0.fits
+lofar/lba-deep/published/www.lofar-surveys.org/public/lba_bootes/bootes_deep_lba_hbashift.cat.v1.0.fits	https://www.lofar-surveys.org/public/lba_bootes/bootes_deep_lba_hbashift.cat.v1.0.fits
+lofar/lba-deep/published/www.lofar-surveys.org/public/lba_bootes/image_full_phase_m.NS_shift.int.facetRestored.blanked.fits	https://www.lofar-surveys.org/public/lba_bootes/image_full_phase_m.NS_shift.int.facetRestored.blanked.fits

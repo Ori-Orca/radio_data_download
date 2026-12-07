@@ -1,0 +1,5 @@
+fast/frb20201124a-pku/FRB20201124A_AprilMay_FAST_PolProf.tar.gz	https://psr.pku.edu.cn/upload/FRB20201124A_Pub1/FRB20201124A_AprilMay_FAST_PolProf.tar.gz
+fast/frb20201124a-pku/burst-info_and_waiting-time.zip	https://psr.pku.edu.cn/upload/FRB20201124A_Pub1/burst-info_and_waiting-time.zip
+fast/frb20201124a-pku/jiang2024-fig1.tar	https://psr.pku.edu.cn/upload/FRB20201124A_Pub2/fig1.tar
+fast/frb20201124a-pku/xu2022-extfig6.tar	https://psr.pku.edu.cn/upload/FRB20201124A_Pub1/ExtendFigure6/Extfig6.tar
+fast/frb20201124a-pku/xu2022-fig2.tar	https://psr.pku.edu.cn/upload/FRB20201124A_Pub1/Figure2/fig2.tar

@@ -1,0 +1,1 @@
+lofar/vlotss/published/www.lofar-surveys.org/public/vlotss_dr2_cat_accepted.fits	https://www.lofar-surveys.org/public/vlotss_dr2_cat_accepted.fits

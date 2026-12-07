@@ -1,0 +1,3 @@
+lofar/lolss-pdr/published/www.lofar-surveys.org/public/lba/README.txt	https://www.lofar-surveys.org/public/lba/README.txt
+lofar/lolss-pdr/published/www.lofar-surveys.org/public/lba/mosaic-v1p0.fits	https://www.lofar-surveys.org/public/lba/mosaic-v1p0.fits
+lofar/lolss-pdr/published/www.lofar-surveys.org/public/lba/mosaic-v1p0.pybdsm.srl.fits	https://www.lofar-surveys.org/public/lba/mosaic-v1p0.pybdsm.srl.fits

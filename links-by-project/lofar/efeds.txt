@@ -1,0 +1,3 @@
+lofar/efeds/published/www.lofar-surveys.org/public/efeds/LOFAR_eFEDS_VAC.fits	https://www.lofar-surveys.org/public/efeds/LOFAR_eFEDS_VAC.fits
+lofar/efeds/published/www.lofar-surveys.org/public/efeds/eFEDS_LOFAR_mosaic.pybdsm.srl.FITS	https://www.lofar-surveys.org/public/efeds/eFEDS_LOFAR_mosaic.pybdsm.srl.FITS
+lofar/efeds/published/www.lofar-surveys.org/public/efeds/eFEDS_columns.md	https://www.lofar-surveys.org/public/efeds/eFEDS_columns.md

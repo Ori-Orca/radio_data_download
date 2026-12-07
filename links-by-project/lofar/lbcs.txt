@@ -1,0 +1,1 @@
+lofar/lbcs/lbcs.csv	https://vo.astron.nl/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&MAXREC=100000&QUERY=SELECT+%2A+FROM+lbcs.main

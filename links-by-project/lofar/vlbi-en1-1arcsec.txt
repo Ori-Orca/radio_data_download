@@ -1,0 +1,5 @@
+lofar/vlbi-en1-1arcsec/published/www.lofar-surveys.org/public/ELAIS-N1-1arcsec/1arc_en1_field_image_pybdsf_column_description.md	https://www.lofar-surveys.org/public/ELAIS-N1-1arcsec/1arc_en1_field_image_pybdsf_column_description.md
+lofar/vlbi-en1-1arcsec/published/www.lofar-surveys.org/public/ELAIS-N1-1arcsec/1arcsec.final.fits	https://www.lofar-surveys.org/public/ELAIS-N1-1arcsec/1arcsec.final.fits
+lofar/vlbi-en1-1arcsec/published/www.lofar-surveys.org/public/ELAIS-N1-1arcsec/1arcsec_gaus.rms.fits	https://www.lofar-surveys.org/public/ELAIS-N1-1arcsec/1arcsec_gaus.rms.fits
+lofar/vlbi-en1-1arcsec/published/www.lofar-surveys.org/public/ELAIS-N1-1arcsec/1asec_en1_field_image_pb.fits	https://www.lofar-surveys.org/public/ELAIS-N1-1arcsec/1asec_en1_field_image_pb.fits
+lofar/vlbi-en1-1arcsec/published/www.lofar-surveys.org/public/ELAIS-N1-1arcsec/1asec_en1_field_image_pb_corr.fits	https://www.lofar-surveys.org/public/ELAIS-N1-1arcsec/1asec_en1_field_image_pb_corr.fits

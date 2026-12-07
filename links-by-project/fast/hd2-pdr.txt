@@ -1,0 +1,2 @@
+fast/hd2-pdr/HD2_pilotDR_HI_catalog.fits	https://ccg-fast.github.io/hd2/release/pdr/HD2_pilotDR_HI_catalog.fits
+fast/hd2-pdr/HD2_pilotDR_HI_catalog.fits.README.md	https://ccg-fast.github.io/hd2/release/pdr/HD2_pilotDR_HI_catalog.fits.README.md

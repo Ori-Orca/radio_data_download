@@ -1,0 +1,1 @@
+mwa/gleam-x-dr2/gleam-x-dr2.vot	https://vizier.cds.unistra.fr/viz-bin/votable?-source=VIII%2F113&-out.max=unlimited

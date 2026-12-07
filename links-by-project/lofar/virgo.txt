@@ -1,0 +1,9 @@
+lofar/virgo/published/www.lofar-surveys.org/public/virgo_survey/lvcs-low-mosaic-cat.fits	https://www.lofar-surveys.org/public/virgo_survey/lvcs-low-mosaic-cat.fits
+lofar/virgo/published/www.lofar-surveys.org/public/virgo_survey/lvcs_230313_dist.csv	https://www.lofar-surveys.org/public/virgo_survey/lvcs_230313_dist.csv
+lofar/virgo/published/www.lofar-surveys.org/public/virgo_survey/mosaics/low-mosaic-residual.fits	https://www.lofar-surveys.org/public/virgo_survey/mosaics/low-mosaic-residual.fits
+lofar/virgo/published/www.lofar-surveys.org/public/virgo_survey/mosaics/low-mosaic-restored.fits	https://www.lofar-surveys.org/public/virgo_survey/mosaics/low-mosaic-restored.fits
+lofar/virgo/published/www.lofar-surveys.org/public/virgo_survey/mosaics/mosaic-residual.fits	https://www.lofar-surveys.org/public/virgo_survey/mosaics/mosaic-residual.fits
+lofar/virgo/published/www.lofar-surveys.org/public/virgo_survey/mosaics/mosaic-restored.fits	https://www.lofar-surveys.org/public/virgo_survey/mosaics/mosaic-restored.fits
+lofar/virgo/published/www.lofar-surveys.org/public/virgo_survey/mosaics/shifted-mosaic-restored.fits	https://www.lofar-surveys.org/public/virgo_survey/mosaics/shifted-mosaic-restored.fits
+lofar/virgo/published/www.lofar-surveys.org/public/virgo_survey/mosaics/vlow-mosaic-residual.fits	https://www.lofar-surveys.org/public/virgo_survey/mosaics/vlow-mosaic-residual.fits
+lofar/virgo/published/www.lofar-surveys.org/public/virgo_survey/mosaics/vlow-mosaic-restored.fits	https://www.lofar-surveys.org/public/virgo_survey/mosaics/vlow-mosaic-restored.fits

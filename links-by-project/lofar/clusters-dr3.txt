@@ -1,0 +1,3 @@
+lofar/clusters-dr3/published/www.lofar-surveys.org/public/DR3-clusters/allrunet.fits	https://www.lofar-surveys.org/public/DR3-clusters/allrunet.fits
+lofar/clusters-dr3/published/www.lofar-surveys.org/public/DR3-clusters/curated_subsample_DE.fits	https://www.lofar-surveys.org/public/DR3-clusters/curated_subsample_DE.fits
+lofar/clusters-dr3/published/www.lofar-surveys.org/public/DR3-clusters/pointings_dr3_quality.fits	https://www.lofar-surveys.org/public/DR3-clusters/pointings_dr3_quality.fits
